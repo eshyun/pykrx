@@ -35,7 +35,8 @@ classifiers = [
 urls = {Homepage = "https://github.com/sharebook-kr/pykrx/"}
 dependencies = [
   "requests>=2.32.0",
-  "pandas>=2.2.0,<3.0",
+  # "pandas>=2.2.0,<3.0",
+  "pandas>=2.2.0",
   "numpy>=2.0",
   "xlrd>=2,<3",
   "deprecated>=1.2.14",
